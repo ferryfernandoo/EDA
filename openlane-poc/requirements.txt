@@ -1,0 +1,3 @@
+gdspy==1.5.4
+numpy
+shapely

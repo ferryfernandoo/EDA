@@ -1,0 +1,16 @@
+#XSLASH v1
+@name Example Project 1
+@author Ferry
+@version 1.0
+@description Simple two-gate example (AND -> OR)
+
+NODES:
+# id    label  x    y   selected locked zIndex properties
+n1 AND 100 120 0 0 0 {}
+n2 OR  300 120 0 0 1 {}
+
+EDGES:
+e1 n1 n2 "net_1"
+
+PAN 0 0
+ZOOM 1

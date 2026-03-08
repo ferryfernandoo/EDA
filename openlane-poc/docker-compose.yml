@@ -1,0 +1,19 @@
+version: '3.7'
+services:
+  openlane:
+    image: efabless/openlane:latest
+    container_name: openlane_poc
+    tty: true
+    volumes:
+      - ./designs:/openlane/designs
+      - ./results:/openlane/runs
+    environment:
+      - USER_ID=1000
+    entrypoint: ["/bin/bash","-lc"]
+    command: |
+      echo "POC container started";
+      echo "This container expects you to run the OpenLane flow from inside the container.";
+      echo "Replace this command with the appropriate OpenLane invocation for your setup.";
+      sleep 2;
+      # Keep the container alive briefly so the user can exec in; the run script will orchestrate the real flow
+      sleep 5
